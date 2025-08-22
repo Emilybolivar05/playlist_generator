@@ -1,0 +1,5 @@
+# Environment file with secrets
+.env
+
+# Virtual environment folder
+venv_playlist/
